@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <style>
+        .nav {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        a {
+            text-decoration: none;
+            font-weight: bold;
+
+        }
+
+        a:hover {
+            color: rgb(27, 175, 234);
+        }
+
+        button:active {
+            background-color: rgb(72, 72, 133);
+            color: aliceblue;
+        }
+
+
+        fieldset {
+
+            background-color: rgb(92, 72, 101);
+            color: aliceblue;
+            width: 400px;
+            height: auto;
+            margin: 0 auto;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 30px;
+            border-radius: 10px 10px 10px;
+            color: black;
+            margin-bottom: 20px;
+
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+        }
+
+        legend {
+            text-align: center;
+            background-color: rgb(129, 104, 203);
+        }
+
+        .button {
+            width: 100px;
+            background: rgb(70, 224, 78);
+            width: 400px;
+            height: 30px;
+            margin-left: 30px;
+        }
+
+
+        body {
+            background: rgb(207, 202, 202);
+            margin: auto;
+        }
+
+        .top {
+            width: 90%;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: aqua;
+            margin-left: 50px;
+
+        }
+
+        footer {
+            background-color: aqua;
+            text-align: center;
+            margin-left: 50px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+
+
+        <div class="nav">
+            <nav>
+                <ul>
+                    <li><a href="./index.html">home</a></li>
+                    <li><a href="./team.html">news</a></li>
+                    <li><a href="./registration.html">register</a></li>
+                    <li><a href="./contact.html">contact</a></li>
+                </ul>
+            </nav>
+        </div><br><br>
+        <div>
+            <h1>register know</h1>
+
+
+            <fieldset>
+                <legend>register form</legend>
+                <form action="">
+                    <p>
+                        <label for="full name">Full Name:</label>
+                        <input type="text" name="Full name" id="Full Name" required placeholder="Full Name"><br>
+                    </p>
+                    <p>
+                        <label for="Email">Email:</label>
+                        <input type="email" name="Email" id="Email" required placeholder="Email"><br>
+                    </p>
+                    <p>
+                        <label for="Adress">Adress</label>
+                        <input type="text" name="Adress" id="Adress" required placeholder="Adress"><br>
+                    </p>
+                    <p>
+                        <label for="gender">Gender</label>
+                        <input type="radio" name="gender" value="male">
+                        <label for="male">male</label>
+                        <input type="radio" name="gender" value="female">
+                        <label for="female"> female</label><br>
+                    </p>
+                    <p>
+                        <label for="">select your distrigt</label>
+                        <input type="text" name="country" id="district" list="distrigts">
+                        <datalist id="distrigts">
+                            <option>hodan</option>
+                            <option>heliwa</option>
+                            <option>madino</option>
+                            <option>wabari</option>
+                            <option>howlwadag</option>
+                            <option>warta nabada</option>
+                        </datalist><br>
+                    </p>
+                    <p>
+                        <label for="" choose you skills>choose you focult</label><br>
+                        <input type="checkbox" name="computer science" id="computer science">
+                        <label for="photograph">computer science</label><br>
+                        <input type="checkbox" name="business" id="business">
+                        <label for="Editor">business</label><br>
+                        <input type="checkbox" name="medicine" id="medicine">
+                        <label for="anchor">medicine</label><br>
+                        <input type="checkbox" name="it" id="it">
+                        <label for="anchor">IT</label><br>
+                    </p>
+                    <p>
+                        <label for="photo">upload photo:</label>
+                        <input type="file" name="photo" id="photo"><br><br>
+                    </p>
+                    <input type="reset" name="reset" value="CLEAR ">&nbsp;&nbsp;
+
+                    <button type="submit" value="submit">send</button> <br><br>
+
+                </form>
+            </fieldset>
+        </div>
+
+        <footer>
+            <h3>
+                <p>&copy;khadiija hospital</p>
+            </h3>
+        </footer>
+    </div>
+
+
+
+
+</body>
+
+</html>
